@@ -1,0 +1,8 @@
+wordpress:
+  image: <dockerhub>/wp-app
+
+mysql:
+  image: <dockerhub>/wp-mysql
+
+nginx:
+  image: <dockerhub>/wp-nginx

@@ -1,0 +1,8 @@
+FROM mysql:8.0
+
+ENV MYSQL_DATABASE=wordpress
+ENV MYSQL_USER=wpuser
+ENV MYSQL_PASSWORD=wppassword
+ENV MYSQL_ROOT_PASSWORD=rootpassword
+
+EXPOSE 3306
